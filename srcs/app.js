@@ -1,5 +1,5 @@
-import React from './app';
-import './src/style.css';
+import React from 'react';
+import './style.css';
 
 const marvelMovies = [
   {
