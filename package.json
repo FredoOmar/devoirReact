@@ -1,0 +1,23 @@
+{
+  "name": "devoirreact",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite dev",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "nodemon": "^3.1.10",
+    "vite": "^6.3.5"
+  },
+  "dependencies": {
+    "next": "^15.4.6",
+    "react-scripts": "^5.0.1"
+  }
+}
